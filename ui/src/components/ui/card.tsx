@@ -1,7 +1,7 @@
 // Copyright (c) Abstract Machines
 // SPDX-License-Identifier: Apache-2.0
 
-import type { HTMLAttributes } from "preact/compat";
+import type { HeadingHTMLAttributes, HTMLAttributes } from "preact";
 import { cn } from "@/lib/utils";
 
 export function Card({ className, ...props }: HTMLAttributes<HTMLDivElement>) {
@@ -34,7 +34,7 @@ export function CardHeader({
 export function CardTitle({
   className,
   ...props
-}: HTMLAttributes<HTMLHeadingElement>) {
+}: HeadingHTMLAttributes<HTMLHeadingElement>) {
   return (
     <h3
       className={cn(

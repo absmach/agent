@@ -1,6 +1,7 @@
 // Copyright (c) Abstract Machines
 // SPDX-License-Identifier: Apache-2.0
 
+import type { CaptionHTMLAttributes } from "preact";
 import type {
   HTMLAttributes,
   TableHTMLAttributes,
@@ -102,7 +103,7 @@ export function TableCell({
 export function TableCaption({
   className,
   ...props
-}: HTMLAttributes<HTMLTableCaptionElement>) {
+}: CaptionHTMLAttributes<HTMLTableCaptionElement>) {
   return (
     <caption
       className={cn("mt-4 text-sm text-muted-foreground", className)}

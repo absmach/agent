@@ -10,6 +10,7 @@ import {
   Settings,
   XCircle,
 } from "lucide-react";
+import type { HTMLInputTypeAttribute } from "preact";
 import { useCallback, useEffect, useState } from "preact/hooks";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -232,7 +233,7 @@ export function ConfigCard() {
     id: keyof Config,
     label: string,
     placeholder: string,
-    type = "text",
+    type: HTMLInputTypeAttribute = "text",
   ) {
     return (
       <div className="flex flex-col gap-1.5">

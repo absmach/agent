@@ -2,8 +2,12 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { X } from "lucide-react";
+import type {
+  ButtonHTMLAttributes,
+  HeadingHTMLAttributes,
+  HTMLAttributes,
+} from "preact";
 import { type ComponentChildren, createContext } from "preact";
-import type { HTMLAttributes } from "preact/compat";
 import { useContext, useEffect, useState } from "preact/hooks";
 import { cn } from "@/lib/utils";
 
@@ -47,7 +51,7 @@ export function Dialog({
 export function DialogTrigger({
   children,
   ...props
-}: HTMLAttributes<HTMLButtonElement>) {
+}: ButtonHTMLAttributes<HTMLButtonElement>) {
   const { setOpen } = useContext(DialogCtx);
   return (
     <button type="button" onClick={() => setOpen(true)} {...props}>
@@ -139,7 +143,7 @@ export function DialogFooter({
 export function DialogTitle({
   className,
   ...props
-}: HTMLAttributes<HTMLHeadingElement>) {
+}: HeadingHTMLAttributes<HTMLHeadingElement>) {
   return (
     <h2
       className={cn(
