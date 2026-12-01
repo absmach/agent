@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { cva, type VariantProps } from "class-variance-authority";
-import type { HTMLAttributes } from "preact/compat";
+import type { HeadingHTMLAttributes, HTMLAttributes } from "preact";
 import { cn } from "@/lib/utils";
 
 const alertVariants = cva(
@@ -42,7 +42,7 @@ export function Alert({ className, variant, ...props }: AlertProps) {
 export function AlertTitle({
   className,
   ...props
-}: HTMLAttributes<HTMLHeadingElement>) {
+}: HeadingHTMLAttributes<HTMLHeadingElement>) {
   return (
     <h5
       className={cn("mb-1 font-medium leading-none tracking-tight", className)}

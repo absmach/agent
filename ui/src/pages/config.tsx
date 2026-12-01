@@ -36,7 +36,7 @@ interface RuntimeConfig {
 const RUNTIME_KEYS: {
   key: keyof RuntimeConfig;
   label: string;
-  type: string;
+  type: "select" | "text" | "password";
   options?: string[];
 }[] = [
   {
@@ -248,7 +248,7 @@ export function ConfigPage() {
                     ) : (
                       <Input
                         id={`rt-${key}`}
-                        type={type}
+                        type={type === "select" ? "text" : type}
                         value={editValues[key] || ""}
                         onInput={(e) =>
                           setEditValues((v) => ({

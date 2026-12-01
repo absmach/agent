@@ -2,8 +2,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { Check, ChevronRight, Circle } from "lucide-react";
+import type { ButtonHTMLAttributes, HTMLAttributes } from "preact";
 import { type ComponentChildren, createContext } from "preact";
-import type { HTMLAttributes } from "preact/compat";
 import { useContext, useEffect, useRef, useState } from "preact/hooks";
 import { cn } from "@/lib/utils";
 
@@ -45,7 +45,7 @@ export function DropdownMenu({ children }: DropdownMenuProps) {
 export function DropdownMenuTrigger({
   children,
   ...props
-}: HTMLAttributes<HTMLButtonElement>) {
+}: ButtonHTMLAttributes<HTMLButtonElement>) {
   const { open, setOpen, setCoords } = useContext(DropdownContext);
   const ref = useRef<HTMLButtonElement>(null);
 
@@ -133,7 +133,8 @@ export function DropdownMenuContent({
   );
 }
 
-interface DropdownMenuItemProps extends HTMLAttributes<HTMLButtonElement> {
+interface DropdownMenuItemProps
+  extends ButtonHTMLAttributes<HTMLButtonElement> {
   inset?: boolean;
   variant?: "default" | "destructive";
 }
@@ -190,7 +191,7 @@ export function DropdownMenuSeparator({
 }
 
 interface DropdownMenuCheckboxItemProps
-  extends HTMLAttributes<HTMLButtonElement> {
+  extends ButtonHTMLAttributes<HTMLButtonElement> {
   checked?: boolean;
 }
 

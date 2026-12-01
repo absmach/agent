@@ -1,8 +1,8 @@
 // Copyright (c) Abstract Machines
 // SPDX-License-Identifier: Apache-2.0
 
+import type { ButtonHTMLAttributes, HTMLAttributes } from "preact";
 import { type ComponentChildren, createContext } from "preact";
-import type { HTMLAttributes } from "preact/compat";
 import { useContext } from "preact/hooks";
 import { cn } from "@/lib/utils";
 
@@ -59,7 +59,7 @@ export function TabsList({ className, ...props }: TabsListProps) {
   );
 }
 
-interface TabsTriggerProps extends HTMLAttributes<HTMLButtonElement> {
+interface TabsTriggerProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   value: string;
 }
 
