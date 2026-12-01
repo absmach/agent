@@ -26,7 +26,7 @@ func TestFactoryCreateMQTTTransport(t *testing.T) {
 	}
 
 	logger := (*slog.Logger)(nil)
-	service := (agent.Service)(nil)
+	service := agent.Service(nil)
 
 	factory := NewFactory(cfg, service, logger)
 
@@ -64,7 +64,7 @@ func TestFactoryCreateCoAPTransport(t *testing.T) {
 	}
 
 	logger := (*slog.Logger)(nil)
-	service := (agent.Service)(nil)
+	service := agent.Service(nil)
 
 	factory := NewFactory(cfg, service, logger)
 
