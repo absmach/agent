@@ -131,6 +131,46 @@ func (_c *MQTTClient_Connect_Call) RunAndReturn(run func() mqtt.Token) *MQTTClie
 	return _c
 }
 
+// DeleteRoute provides a mock function for the type MQTTClient
+func (_mock *MQTTClient) DeleteRoute(topic string) {
+	_mock.Called(topic)
+	return
+}
+
+// MQTTClient_DeleteRoute_Call is a *mock.Call that shadows Run/Return methods with type explicit version for method 'DeleteRoute'
+type MQTTClient_DeleteRoute_Call struct {
+	*mock.Call
+}
+
+// DeleteRoute is a helper method to define mock.On call
+//   - topic string
+func (_e *MQTTClient_Expecter) DeleteRoute(topic interface{}) *MQTTClient_DeleteRoute_Call {
+	return &MQTTClient_DeleteRoute_Call{Call: _e.mock.On("DeleteRoute", topic)}
+}
+
+func (_c *MQTTClient_DeleteRoute_Call) Run(run func(topic string)) *MQTTClient_DeleteRoute_Call {
+	_c.Call.Run(func(args mock.Arguments) {
+		var arg0 string
+		if args[0] != nil {
+			arg0 = args[0].(string)
+		}
+		run(
+			arg0,
+		)
+	})
+	return _c
+}
+
+func (_c *MQTTClient_DeleteRoute_Call) Return() *MQTTClient_DeleteRoute_Call {
+	_c.Call.Return()
+	return _c
+}
+
+func (_c *MQTTClient_DeleteRoute_Call) RunAndReturn(run func(topic string)) *MQTTClient_DeleteRoute_Call {
+	_c.Run(run)
+	return _c
+}
+
 // Disconnect provides a mock function for the type MQTTClient
 func (_mock *MQTTClient) Disconnect(quiesce uint) {
 	_mock.Called(quiesce)
