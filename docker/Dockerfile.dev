@@ -1,7 +1,7 @@
 # Copyright (c) Abstract Machines
 # SPDX-License-Identifier: Apache-2.0
 
-FROM alpine:3.24
+FROM alpine:3.25
 # For debugging purposes, socat is installed to create virtual serial ports
 RUN apk add socat
 ARG SVC

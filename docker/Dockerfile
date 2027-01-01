@@ -33,7 +33,7 @@ RUN apk update && apk add make && \
     -o build/magistrala-$SVC cmd/main.go && \
     mv build/magistrala-$SVC /exe
 
-FROM alpine:3.24
+FROM alpine:3.25
 # For debugging purposes, socat is installed to create virtual serial ports
 RUN apk add socat
 COPY --from=builder /exe /
